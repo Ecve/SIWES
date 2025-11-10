@@ -1,0 +1,143 @@
+body{
+    background-image: url(bacimg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header{
+    position: static;
+    top: 0;
+    width: 100%;
+    align-items: flex-end;
+    justify-content: space-between;
+    display: flex;
+    padding: -5px 10px;
+}
+header .logo{
+    max-width: 100%;
+    display: flex;
+    align-items: flex-end;
+    height: auto;
+}
+.logo{
+    width: 200px !important;
+    margin-bottom: 5px;
+
+}
+nav{
+    margin-bottom: 8px;
+    font-size: 18px;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(172, 177, 171);
+    margin: 0 15px;
+    transition: 0.3s;
+}
+.nav-item:hover{
+    text-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+.upper{
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+.table-container{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px 0;
+}.table{
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 1.5s box-shadow;
+}
+.table:hover{
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 30px 60px -10px, rgba(0, 0, 0, 0.22) 0px 18px 36px -18px;
+}
+.table-image{
+    width: 300px !important;
+    height: 280px;
+}
+.table-text{
+    padding: 20px;
+    color: white;
+    text-size-adjust: 20%;
+}
+.table-text h2{
+    margin: 10px 0;
+    color: rgb(30, 39, 27);
+    font-size: 40px;
+}
+
+.explore-button {
+    display: block;
+    margin: 30px auto;
+    padding: 15px 30px;
+    font-size: 18px;
+    color: white;
+    background-color: rgb(63, 199, 14);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.explore-button:hover {
+    background-color: rgb(63, 170, 0);
+}
+.footer {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+.social-icons {
+    margin-top: 10px;
+}
+.social-icons a {
+    margin: 0 10px;
+    display: inline-block;
+}
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease;
+}
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+@media (max-width: 768px) {
+    .table-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .table {
+        width: 80%;
+    }
+    .table-image {
+        width: 100% !important;
+    }
+}
+@media (max-width: 480px) {
+    nav a {
+        font-size: 16px;
+        margin: 0 10px;
+    }
+    .explore-button {
+        width: 80%;
+        font-size: 16px;
+    }
+}
