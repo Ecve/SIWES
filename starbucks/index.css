@@ -1,0 +1,225 @@
+body{
+    background-color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+.header{
+    background: #ffffff;
+    color: #000000;
+    padding: 10px 0;
+    text-align: center;
+}
+.navbar{
+    background: #ffffff;
+    color: #000000;
+    padding: 5px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar a{
+    color: #000000;
+    margin: auto;
+    text-decoration: none;
+}
+.navbar a:hover{
+    color: rgb(59, 156, 100);
+}
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+.nav-links a{
+    padding: 0;
+}
+.nav-links{
+    margin: 0 10px;
+    color: #000000;
+    text-decoration: none;
+    display: flex;
+    font-size: large;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    gap: 10px;
+    padding: 0;
+}
+.login{
+    border: 1px solid;
+    background-color: white;
+    color: rgb(19, 17, 17);
+    padding: 7px 10px;
+    cursor: pointer;
+    border-color: rgb(19, 17, 17);
+    font-size: 15px;
+    border-radius: 20px;
+}
+.join-btn{
+    border: 1px solid;
+    border-radius: 20px;
+    background-color: black;
+    border-color: black;
+    color: white;
+    padding: 7px 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.btn-nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: large;
+}
+li {
+    list-style: none;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top-container{
+    background-color: #2c462c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.order{
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.order-btn{
+    background-color: #2c462c;
+    color: white;
+    border: 1px solid;
+    text-decoration: bold;
+    padding: 7px 10px;
+    cursor: pointer;
+    border-color: white;
+    font-size: 15px;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+.cup-image{
+    width: 700px;
+    height: auto;
+    border: none;
+    padding: 0;
+}
+.card p{
+    font-size: 20px;
+    line-height: 1.5;
+    color: white;
+    text-decoration: solid;
+}
+.card{
+    border: none;
+    padding: 0;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    color: white;
+}
+.card h3{
+    margin-top: 0;
+    color: white;
+    font-size: 27px;
+}
+.container1{
+    background-color: #533a26;
+}
+.learn-more-btn{
+    background-color: white;
+    color: rgb(19, 17, 17);
+    border: 1px solid;
+    text-decoration: bold;
+    padding: 7px 10px;
+    cursor: pointer;
+    border-color: white;
+    font-size: 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.container2{
+    background-color: #2c462c;
+}
+.eGift-btn{
+    background-color: #2c462c;
+    color: white;
+    border: 1px solid;
+    text-decoration: bold;
+    padding: 7px 10px;
+    cursor: pointer;
+    border-color: white;
+    font-size: 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.container3{
+    background-color: #275c46;
+}
+.Enter{
+    background-color: white;
+    color: #275c46;
+    border: 1px solid;
+    text-decoration: solid;
+    padding: 7px 10px;
+    cursor: pointer;
+    border-color: white;
+    font-size: 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.container4{
+    background-color: #afb891;
+    color: #1d553e;
+}
+.container4 p{
+    color: #1d553e;
+}
+.join{
+    background-color: #afb891;
+    color: #1d553e;
+    border: 1px solid;
+    text-decoration: solid;
+    padding: 7px 10px;
+    cursor: pointer;
+    border-color: #1d553e;
+    font-size: 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.container5 h5{
+    color: #131615;
+}
+.heading5, .heading6, .heading7{
+    margin: 40px;
+}
+.footer-text{
+    margin: 0px;
+    
+}
+.footer p{
+    box-shadow: rgb(19, 22, 21, 0.4);
+}
+.footer-column{
+    text-decoration: none;
+}

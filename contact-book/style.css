@@ -1,0 +1,83 @@
+body{
+    background-color: black;
+    color: hsl(100, 100%, 100%);
+    text-align: center;
+    font-family: lucida, comic sans ms, fantasy;
+}
+.telt{
+    color: hsl(100, 100%, 100%);
+    text-align: center;
+    font-style: fantasy;
+    font-size: 50px;
+    padding: 5px; 
+    border: none;
+}
+.container{
+    background-color: rgb(3, 3, 3);
+    width: 100%;
+    margin: 20px auto;
+    align-items: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    align-items: center;
+}
+.submit-btn{
+    color: white;
+    background-color: rgb(25, 24, 24);
+    border-radius: 15px;
+    padding-left : 30px;
+    padding-right : 30px;
+    padding-top : 10px;
+    padding-bottom : 10px;
+    transition: o.15s ease;
+    border: none;
+    
+}
+.submit-btn:hover{
+        background-color: rgb(79, 79, 79);
+         box-shadow: 5px 5px 30px rgb(82, 82, 82, 0.5);
+        cursor: pointer;  
+}
+
+.mb-3 input{
+    border-radius: 40px;
+    padding: 10px;
+    margin: 10px;
+    width: 100%;
+    font-size: 16px;
+    background-color: rgb(43, 42, 42);
+    color: white;
+    border: none;
+    box-sizing: border-box;
+
+}
+.mb-3 input:hover{
+        background-color: rgb(36, 36, 36);
+         box-shadow: 5px 5px 30px rgb(82, 82, 82, 0,6);
+        cursor: pointer; 
+} 
+
+header{
+    display: flex;
+    align-items: center;
+}
+
+.edit-btn{
+    padding: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    margin: 2px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(252, 252, 252);
+}
+
+p .name{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    text-decoration: none;
+    color: white;
+}
